@@ -3,7 +3,6 @@
 -- SQL Project: Rayaan Mirza
 -- Focus: Player performance patterns across surfaces and tournaments
 -- ============================================
-.quite
 
 -- QUERY 1: Top 10 Players by Win Rate
 -- Shows: Career win % for players with 10+ matches
