@@ -2,7 +2,7 @@
 
 **Author:** Rayaan Mirza  
 **Date:** 5th July 2026  
-**Skills Demonstrated:** SQL queries, data aggregation, window functions, subqueries, joins  
+**Skills Demonstrated:** SQL queries, data aggregation, subqueries, joins  
 **Dataset:** ATP tennis match records (2022–2026) | 2,444 matches
 
 ## Project Overview
